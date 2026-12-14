@@ -25,9 +25,9 @@ classifiers = [
 dependencies = ["haystack-ai>=2.22.0", "llama-stack>=0.4.0"]
 
 [project.urls]
-Documentation = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/llama-stack#readme"
+Documentation = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/llama_stack#readme"
 Issues = "https://github.com/deepset-ai/haystack-core-integrations/issues"
-Source = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/llama-stack"
+Source = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/llama_stack"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/haystack_integrations"]

@@ -33,7 +33,7 @@ dependencies = ["haystack-ai>=2.24.1", "lara-sdk"]
 
 [project.urls]
 Documentation = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/lara#readme"
-Issues = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/issues"
+Issues = "https://github.com/deepset-ai/haystack-core-integrations/issues"
 Source = "https://github.com/deepset-ai/haystack-core-integrations/tree/main/integrations/lara"
 
 [tool.hatch.build.targets.wheel]
